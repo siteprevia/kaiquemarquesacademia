@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080a0e" />
+  <meta name="description" content="Treino personalizado, horários agendados e acompanhamento individual em Goiatuba. Agende sua aula experimental na Kaique Marques Academia." />
+  <title>Kaique Marques Academia — Treino com propósito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Kaique Marques Academia, início">
+      <img src="logo-kaique-marques.jpg" alt="Logo Kaique Marques Academia" />
+      <span>KAIQUE MARQUES<small>ACADEMIA</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#diferenciais">A academia</a><a href="#experiencia">Sua experiência</a><a href="#localizacao">Localização</a>
+    </nav>
+    <a class="header-cta" href="#agendar">Agendar aula <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-photo" role="img" aria-label="Ambiente de academia com equipamentos de treino"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> GOIATUBA · GO</div>
+        <h1>SEU TREINO.<br/><em>SEU RITMO.</em><br/>SEU RESULTADO.</h1>
+        <p>Uma academia feita para você treinar com atenção, constância e um plano que respeita seus objetivos.</p>
+        <div class="hero-actions"><a class="button button-blue" href="#agendar">Quero fazer uma aula experimental <span>↗</span></a><a class="text-link" href="#diferenciais">Conheça a academia <span>↓</span></a></div>
+        <div class="hero-proof"><div class="proof-mark">KM</div><div><strong>Treino personalizado</strong><small>Mais atenção em cada movimento.</small></div><div class="proof-line"></div><div><strong>Horário agendado</strong><small>Treine com mais espaço e foco.</small></div></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div><div class="hero-vertical">KAIQUE MARQUES ACADEMIA</div>
+    </section>
+    <section class="intro section-pad" id="diferenciais">
+      <div class="section-kicker">TREINAR BEM MUDA TUDO <span>—</span> 01</div>
+      <div class="intro-grid"><h2>MENOS DISTRAÇÃO.<br/><em>MAIS EVOLUÇÃO.</em></h2><div class="intro-copy"><p>Aqui, seu treino tem intenção. Os horários são agendados, o número de pessoas por horário é limitado e o acompanhamento é personalizado.</p><a class="arrow-link" href="#experiencia">Esse é o meu tipo de treino <b>↗</b></a></div></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-no">01</span><div class="feature-icon">◷</div><h3>HORÁRIO<br/>AGENDADO</h3><p>Organize sua rotina e venha treinar com tranquilidade.</p></article>
+        <article class="feature"><span class="feature-no">02</span><div class="feature-icon">◎</div><h3>VAGAS<br/>LIMITADAS</h3><p>Poucas pessoas por horário para um ambiente mais confortável.</p></article>
+        <article class="feature"><span class="feature-no">03</span><div class="feature-icon">↗</div><h3>TREINO<br/>PERSONALIZADO</h3><p>Orientação individualizada para avançar com consistência.</p></article>
+      </div>
+    </section>
+    <section class="experience" id="experiencia">
+      <div class="experience-image"></div><div class="experience-panel"><div class="section-kicker">COMECE PELO PRIMEIRO PASSO <span>—</span> 02</div><h2>VEM SENTIR<br/>A DIFERENÇA.</h2><p>Conheça o espaço, converse sobre seus objetivos e experimente uma rotina de treino pensada para você.</p><ul><li><span>01</span> Escolha o melhor dia e horário</li><li><span>02</span> Conte um pouco sobre seu objetivo</li><li><span>03</span> Confirme tudo direto pelo WhatsApp</li></ul><a class="button button-light" href="#agendar">Agendar minha aula <span>↗</span></a></div>
+    </section>
+    <section class="booking section-pad" id="agendar">
+      <div class="section-kicker">SUA PRÓXIMA ETAPA COMEÇA AQUI <span>—</span> 03</div>
+      <div class="booking-grid"><div class="booking-copy"><h2>SEU LUGAR<br/><em>É NO TREINO.</em></h2><p>Preencha seus dados e a gente abre uma conversa no WhatsApp para combinar os detalhes da sua aula experimental.</p><div class="booking-note"><span>✳</span> Sem compromisso. Vamos encontrar um horário que funcione para você.</div></div>
+      <form id="booking-form" class="booking-form">
+        <label>Seu nome<input name="name" type="text" placeholder="Como podemos te chamar?" required autocomplete="name" /></label>
+        <div class="form-row"><label>Dia que prefere<input name="day" type="date" required /></label><label>Horário<select name="time" required><option value="" disabled selected>Selecione</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label></div>
+        <label>O que você procura?<select name="goal"><option>Aula experimental</option><option>Conhecer os planos</option><option>Treino personalizado</option><option>Outro assunto</option></select></label>
+        <button class="button button-blue form-submit" type="submit">Continuar no WhatsApp <span>↗</span></button><small class="form-caption">Você confirma o horário diretamente com a equipe.</small>
+      </form></div>
+    </section>
+    <section class="location" id="localizacao"><div class="location-photo"></div><div class="location-card"><div class="section-kicker">ESTAMOS PERTO DE VOCÊ</div><h2>VEM PRA<br/><em>KAIQUE MARQUES.</em></h2><p class="address">Av. Presidente Vargas, 493<br/>Goiatuba, Goiás · 75600-000</p><a class="arrow-link" target="_blank" rel="noreferrer" href="https://maps.google.com/?q=Av.+Presidente+Vargas,+493,+Goiatuba,+GO">Abrir no mapa <b>↗</b></a></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><img src="logo-kaique-marques.jpg" alt="" /><span>KAIQUE MARQUES<small>ACADEMIA</small></span></a><p>Treino personalizado. No seu ritmo.</p><div class="footer-links"><a href="https://www.instagram.com/kaiquemarquesacademia/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="#agendar">Agendar aula ↗</a></div><small class="copyright">© <span id="year"></span> Kaique Marques Academia · Goiatuba, GO</small></footer>
+  <a class="whatsapp-float" href="https://wa.me/5564993116576?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Kaique%20Marques%20Academia." target="_blank" rel="noreferrer" aria-label="Fale com a academia pelo WhatsApp"><span>☏</span><b>Fale com a gente</b></a>
+  <script src="script.js"></script>
+</body>
+</html>
+
